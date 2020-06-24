@@ -3,13 +3,13 @@
 
 This page will give you important information and useful links to facillitate your competition.
 
-____
+
 ## Useful Links
 **Rules:**  [click here](download link)
 
 **Replenish Request Form:**  [Click here](https://forms.gle/onVRqMoBndmg4KW77)
 
-_____
+
 
 ## Leaderboard (Top 5)
 
